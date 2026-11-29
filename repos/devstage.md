@@ -12,6 +12,7 @@ This page lists landmark literature reporting the developmental staging of chond
 |----|----|----|----|
 |elephant fish|*Callorhinchus milii*|oviparous|[Didier et al., 1998](https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1097-4687(199804)236:1%3C25::AID-JMOR2%3E3.0.CO;2-N)|
 |brownbanded bamboo shark|*Chiloscyllium punctatum*|oviparous|[Onimaru et al., 2018](https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/dvdy.24623); [Harahush et al., 2007](https://www.semanticscholar.org/paper/Captive-breeding-and-embryonic-development-of-%26-Harahush-Fischer/7989197b1b7d557f4d242c036f2b35c4adc04999)| 
+|epaulette shark|*Hemiscyllium ocellatum*|oviparous|[Dale et al., 2026](https://doi.org/10.64898/2026.04.27.721166) - 3-D ontogenetic staging atlas by micro-CT (preprint)|
 |Port Jackson shark|*Heterodontus portusjacksoni*|oviparous|[Rodda & Seymour, 2008](https://doi.org/10.1111/j.1095-8649.2007.01777.x) - full series, 15 stages (online 2007)|
 |bonnethead|*Sphyrna tiburo*|viviparous|[Byrum et al., 2024](https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/dvdy.658) - stages 23–35 (partial series)|
 |Atlantic sharpnose shark|*Rhizoprionodon terraenovae*|viviparous|[Castro & Wourms, 1993](https://doi.org/10.1002/jmor.1052180304) - note: embryo size / gestational-age centred, listed as a staging system in reviews|
